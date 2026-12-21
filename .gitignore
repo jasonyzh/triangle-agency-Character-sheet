@@ -1,0 +1,27 @@
+node_modules/
+*.db
+*.db-shm
+*.db-wal
+server.log
+data/.jwt-secret
+.env
+.env.*
+!.env.example
+
+# 本地工具配置、生成的缓存和工作计划
+/.claude/settings.local.json
+/.opencode/skills/ui-ux-pro-max/
+/.zcode/plans/
+__pycache__/
+
+# 用户上传内容、旧版图片源文件和本地备份
+/data/uploads/
+/data/img/
+/data/*.bak
+
+# 项目介绍视频及封面，仅在本地保留
+/介绍视频/
+
+# 高墙原图由部署者自行提供，仓库只保留目录。
+/data/playwallimg/*
+!/data/playwallimg/.gitkeep
